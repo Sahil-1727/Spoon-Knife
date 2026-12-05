@@ -10,3 +10,5 @@ For some more information on how to fork a repository, [check out our guide, "Fo
 
 
 Practicing the GitHub pull request workflow for Build with Codex.
+
+Local edit: I can update a pull request from my Mac.
